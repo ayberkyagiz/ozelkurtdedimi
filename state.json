@@ -1,11 +1,5 @@
 {
   "daily": {
-    "2026-10-28": {
-      "done": true,
-      "spoke_any": false,
-      "kurt_any": false,
-      "last_url": null
-    },
     "2026-10-30": {
       "done": true,
       "spoke_any": false,
@@ -173,6 +167,12 @@
       "spoke_any": true,
       "kurt_any": false,
       "last_url": "https://chp.org.tr/haberler/chp-lideri-kemal-kilicdaroglu-onceki-chp-genel-baskani-ve-tbmm-baskani-hikmet-cetinin-cenaze-torenine-katildi"
+    },
+    "2026-11-28": {
+      "done": true,
+      "spoke_any": false,
+      "kurt_any": false,
+      "last_url": null
     }
   },
   "streak": 13,
