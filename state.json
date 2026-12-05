@@ -1,11 +1,5 @@
 {
   "daily": {
-    "2026-11-03": {
-      "done": true,
-      "spoke_any": true,
-      "kurt_any": false,
-      "last_url": "https://chp.org.tr/haberler/chp-genel-baskani-kemal-kilicdaroglu-bu-butce-ureticiye-degil-tefecilere-hizmet-ediyor"
-    },
     "2026-11-04": {
       "done": true,
       "spoke_any": false,
@@ -173,9 +167,15 @@
       "spoke_any": true,
       "kurt_any": false,
       "last_url": "https://chp.org.tr/haberler/chp-lideri-kemal-kilicdaroglundan-corumdaki-depremine-liskin-aciklama-temennimiz-can-kaybi-yasanmamis-olmasidir"
+    },
+    "2026-12-04": {
+      "done": true,
+      "spoke_any": true,
+      "kurt_any": false,
+      "last_url": "https://chp.org.tr/haberler/chp-genel-baskani-kemal-kilicdaroglu-gazzeyi-unutmamak-cagimizin-hepimize-yukledigi-bir-vicdan-borcudur"
     }
   },
-  "streak": 14,
+  "streak": 15,
   "streak_result": "demedi",
   "last_monthly_post": "2026-11",
   "last_weekly_post": "2026-11-29"
