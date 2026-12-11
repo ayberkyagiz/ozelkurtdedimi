@@ -1,11 +1,5 @@
 {
   "daily": {
-    "2026-11-10": {
-      "done": true,
-      "spoke_any": true,
-      "kurt_any": false,
-      "last_url": "https://chp.org.tr/haberler/chp-lideri-kemal-kilicdaroglu-bir-bilgeyi-siyasi-ve-askeri-bir-dehayi-ataturku-saygi-rahmet-ve-minnetle-aniyoruz"
-    },
     "2026-11-11": {
       "done": true,
       "spoke_any": true,
@@ -163,6 +157,12 @@
       "last_url": null
     },
     "2026-12-10": {
+      "done": true,
+      "spoke_any": false,
+      "kurt_any": false,
+      "last_url": null
+    },
+    "2026-12-11": {
       "done": true,
       "spoke_any": false,
       "kurt_any": false,
