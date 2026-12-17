@@ -1,11 +1,5 @@
 {
   "daily": {
-    "2026-11-16": {
-      "done": true,
-      "spoke_any": true,
-      "kurt_any": false,
-      "last_url": "https://chp.org.tr/haberler/chp-genel-baskani-kemal-kilicdaroglu-saadet-partisi-genel-baskani-mahmut-arikan-ile-bir-araya-geldi"
-    },
     "2026-11-17": {
       "done": true,
       "spoke_any": true,
@@ -167,9 +161,15 @@
       "spoke_any": false,
       "kurt_any": false,
       "last_url": null
+    },
+    "2026-12-17": {
+      "done": true,
+      "spoke_any": true,
+      "kurt_any": false,
+      "last_url": "https://chp.org.tr/haberler/chp-lideri-kemal-kilicdaroglu-er-sehit-ve-gazi-platformu-ile-gorme-engelli-gaziler-dernegi-temsilcileri-ile-gorustu"
     }
   },
-  "streak": 17,
+  "streak": 18,
   "streak_result": "demedi",
   "last_monthly_post": "2026-11",
   "last_weekly_post": "2026-12-06"
