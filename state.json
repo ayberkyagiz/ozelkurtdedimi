@@ -1,11 +1,5 @@
 {
   "daily": {
-    "2026-11-17": {
-      "done": true,
-      "spoke_any": true,
-      "kurt_any": false,
-      "last_url": "https://chp.org.tr/haberler/chp-genel-baskani-kemal-kilicdaroglu-chp-yolsuzluklara-kapi-aralayan-sikayet-eden-degil-cozum-ureten-bir-partidir"
-    },
     "2026-11-18": {
       "done": true,
       "spoke_any": true,
@@ -167,6 +161,12 @@
       "spoke_any": true,
       "kurt_any": false,
       "last_url": "https://chp.org.tr/haberler/chp-lideri-kemal-kilicdaroglu-er-sehit-ve-gazi-platformu-ile-gorme-engelli-gaziler-dernegi-temsilcileri-ile-gorustu"
+    },
+    "2026-12-18": {
+      "done": true,
+      "spoke_any": false,
+      "kurt_any": false,
+      "last_url": null
     }
   },
   "streak": 18,
