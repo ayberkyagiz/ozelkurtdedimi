@@ -1,11 +1,5 @@
 {
   "daily": {
-    "2026-11-18": {
-      "done": true,
-      "spoke_any": true,
-      "kurt_any": false,
-      "last_url": "https://chp.org.tr/haberler/chp-genel-baskani-kemal-kilicdaroglu-sinem-dedetasi-ziyaret-etti-hizmet-etme-aski-cinde-gorevine-hazir"
-    },
     "2026-11-19": {
       "done": true,
       "spoke_any": true,
@@ -167,9 +161,15 @@
       "spoke_any": false,
       "kurt_any": false,
       "last_url": null
+    },
+    "2026-12-19": {
+      "done": true,
+      "spoke_any": true,
+      "kurt_any": false,
+      "last_url": "https://chp.org.tr/haberler/chp-lideri-kemal-kilicdaroglundan-maras-katliaminin-yil-donumu-mesaji-unutmadik-unutturmayacagiz-bir-daha-asla"
     }
   },
-  "streak": 18,
+  "streak": 19,
   "streak_result": "demedi",
   "last_monthly_post": "2026-11",
   "last_weekly_post": "2026-12-06"
