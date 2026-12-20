@@ -1,11 +1,5 @@
 {
   "daily": {
-    "2026-11-19": {
-      "done": true,
-      "spoke_any": true,
-      "kurt_any": false,
-      "last_url": "https://chp.org.tr/haberler/chp-genel-baskani-kemal-kilicdaroglu-roman-koordinasyon-kurulu-toplantisina-katildi-biz-bu-sorunu-cozmeye-talibiz"
-    },
     "2026-11-20": {
       "done": true,
       "spoke_any": false,
@@ -167,10 +161,16 @@
       "spoke_any": true,
       "kurt_any": false,
       "last_url": "https://chp.org.tr/haberler/chp-lideri-kemal-kilicdaroglundan-maras-katliaminin-yil-donumu-mesaji-unutmadik-unutturmayacagiz-bir-daha-asla"
+    },
+    "2026-12-20": {
+      "done": true,
+      "spoke_any": true,
+      "kurt_any": true,
+      "last_url": "https://chp.org.tr/haberler/chp-lideri-kemal-kilicdaroglundan-selcuk-mizrakliya-ziyaret-bu-cografyada-barisi-saglayacak-olan-siyaset-kurumudur"
     }
   },
-  "streak": 19,
-  "streak_result": "demedi",
+  "streak": 1,
+  "streak_result": "dedi",
   "last_monthly_post": "2026-11",
-  "last_weekly_post": "2026-12-06"
+  "last_weekly_post": "2026-12-20"
 }
