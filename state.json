@@ -1,11 +1,5 @@
 {
   "daily": {
-    "2026-11-20": {
-      "done": true,
-      "spoke_any": false,
-      "kurt_any": false,
-      "last_url": null
-    },
     "2026-11-21": {
       "done": true,
       "spoke_any": false,
@@ -167,9 +161,15 @@
       "spoke_any": true,
       "kurt_any": true,
       "last_url": "https://chp.org.tr/haberler/chp-lideri-kemal-kilicdaroglundan-selcuk-mizrakliya-ziyaret-bu-cografyada-barisi-saglayacak-olan-siyaset-kurumudur"
+    },
+    "2026-12-21": {
+      "done": true,
+      "spoke_any": true,
+      "kurt_any": true,
+      "last_url": "https://chp.org.tr/haberler/chp-genel-baskani-kemal-kilicdaroglundan-mardin-barosuna-ziyaret-cok-dilli-selamlama-zenginligimizdir"
     }
   },
-  "streak": 1,
+  "streak": 2,
   "streak_result": "dedi",
   "last_monthly_post": "2026-11",
   "last_weekly_post": "2026-12-20"
