@@ -1,11 +1,5 @@
 {
   "daily": {
-    "2026-11-24": {
-      "done": true,
-      "spoke_any": true,
-      "kurt_any": false,
-      "last_url": "https://chp.org.tr/haberler/chp-genel-baskani-kemal-kilicdaroglu-belediye-baskanini-transfer-ettiniz-diye-halkin-oylari-size-gelmez"
-    },
     "2026-11-25": {
       "done": true,
       "spoke_any": false,
@@ -167,6 +161,12 @@
       "spoke_any": true,
       "kurt_any": true,
       "last_url": "https://chp.org.tr/haberler/cumhuriyet-halk-partisi-genel-baskani-kemal-kilicdaroglu-devlet-yonetiminde-cifte-standart-olmaz"
+    },
+    "2026-12-25": {
+      "done": true,
+      "spoke_any": false,
+      "kurt_any": false,
+      "last_url": null
     }
   },
   "streak": 1,
