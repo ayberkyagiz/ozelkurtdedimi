@@ -1,11 +1,5 @@
 {
   "daily": {
-    "2026-11-25": {
-      "done": true,
-      "spoke_any": false,
-      "kurt_any": false,
-      "last_url": null
-    },
     "2026-11-26": {
       "done": true,
       "spoke_any": false,
@@ -167,10 +161,16 @@
       "spoke_any": false,
       "kurt_any": false,
       "last_url": null
+    },
+    "2026-12-26": {
+      "done": true,
+      "spoke_any": true,
+      "kurt_any": false,
+      "last_url": "https://chp.org.tr/haberler/chp-lideri-kilicdaroglu-bankadaki-borclarimi-taksitlendir-demeyeceksiniz-borclarimi-sileceksin-kardesim-diyeceksiniz"
     }
   },
   "streak": 1,
-  "streak_result": "dedi",
+  "streak_result": "demedi",
   "last_monthly_post": "2026-11",
   "last_weekly_post": "2026-12-20"
 }
