@@ -1,11 +1,5 @@
 {
   "daily": {
-    "2026-11-28": {
-      "done": true,
-      "spoke_any": false,
-      "kurt_any": false,
-      "last_url": null
-    },
     "2026-11-29": {
       "done": true,
       "spoke_any": false,
@@ -167,9 +161,15 @@
       "spoke_any": false,
       "kurt_any": false,
       "last_url": null
+    },
+    "2026-12-29": {
+      "done": true,
+      "spoke_any": true,
+      "kurt_any": false,
+      "last_url": "https://chp.org.tr/haberler/chp-genel-baskani-kemal-kilicdaroglu-tarihin-cumhuriyet-halk-partililere-yukledigi-sorumluluklar-var"
     }
   },
-  "streak": 1,
+  "streak": 2,
   "streak_result": "demedi",
   "last_monthly_post": "2026-11",
   "last_weekly_post": "2026-12-27"
